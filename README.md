@@ -1,16 +1,23 @@
-# React + Vite
+# AyubChatAI — Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+AyubChatAI is a modern AI-powered chat interface built with **React.js and Vite**, designed to provide users with a smooth and personalized conversational experience. The frontend allows authenticated users to interact with the AI assistant, send questions, receive AI-generated responses, and access their previous conversations through persistent chat history.
 
-Currently, two official plugins are available:
+The application uses **React Context API** for centralized state management, including authentication and chat-related data. **Axios** is used for communicating with backend REST APIs, handling authentication requests, sending user messages, retrieving chat history, and managing application data.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The frontend provides an intuitive chat interface with features such as user authentication, conversation management, message handling, chat history, loading states, and API error handling. It communicates with the backend securely, while the backend handles authentication, AI processing, database operations, and API security.
 
-## React Compiler
+### Frontend Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**JavaScript | React.js | Vite | Context API | Axios**
 
-## Expanding the Oxlint configuration
+### Key Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+* Modern and responsive AI chat interface
+* User authentication and protected application access
+* Send queries and display AI-generated responses
+* Persistent chat history
+* Access and continue previous conversations
+* Centralized state management using Context API
+* REST API integration using Axios
+* Loading and error handling for API requests
+* Clean and component-based React architecture
